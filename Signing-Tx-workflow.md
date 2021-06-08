@@ -1,6 +1,6 @@
 The following diagram shows the workflow of signing a Tx.
 
-1. App will prepare the prepare the Tx in form of **raw payload**.
+1. App will prepare the Tx in form of **raw payload**.
 2. App present this **raw payload** as a **QR code** for **Signer** to scan
 3. Signer (which has the private key) signs the **raw payload** to generate a valid **signature**
 4. Signer presents this **Signature** in form of **QR** code.
