@@ -3,4 +3,4 @@ chainstate will be translated to `api.query.identity.identityOf` => `api.query.[
 extrinsics will be translated to `api.tx.identity.requestJudgement` => `api.tx.[module].[methonName]`
 
 
-[api reference]https://polkadot.js.org/docs/api/start/basics/#metadata
+[api reference](https://polkadot.js.org/docs/api/start/basics/#metadata)
